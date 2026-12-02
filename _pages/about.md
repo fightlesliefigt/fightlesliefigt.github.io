@@ -11,7 +11,7 @@ redirect_from:
 Shanglin is dedicated to developing modern machine learning techniques for neuroimaging, while maintaining interests in generic machine learning topics. 
 Shanglin actively collaborates with world-leading labs in machine learning and neural engineering. 
 
-Shanglin's research interests include geometric deep learning, transfer learning, multimodal neuroimaging, and brain foundation models.
+Shanglin's research interests include transfer learning, multimodal neuroimaging, and brain foundation models.
 
 Researchers in related research fields are welcome to collaborate.
 
