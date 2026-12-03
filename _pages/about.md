@@ -51,7 +51,7 @@ Equal contribution.</b></i>
 <li><p>
   <b>Doctoral Researcher</b> (05/2026–Present)<br>
   Berlin Institute for the Foundations of Learning and Data (BIFOLD), Germany<br>
-  Focus: AI for science<br>
+  Focus: Quantum Chemistry & Computational Neuroscience<br>
   Reference: Prof. Dr. Klaus-Robert Müller 
 </p></li>
 </ul>
@@ -60,7 +60,7 @@ Equal contribution.</b></i>
 <li><p>
   <b>Cooperative Researcher</b> (04/2023–Present)<br>
   Advanced Telecommunications Research Institute International (ATR), Japan<br>
-  Focus: Machine learning for neuroimaging<br>
+  Focus: Computational Neuroscience<br>
   Reference: Prof. Dr. Mitsuo Kawato 
 </p></li>
 </ul>
@@ -69,7 +69,7 @@ Equal contribution.</b></i>
 <li><p>
   <b>Associate Researcher</b> (04/2025–03/2026)<br>
   RIKEN Center for Advanced Intelligence Project (AIP), Japan<br>
-  Focus: Machine learning for neuroimaging<br>
+  Focus: Computational Neuroscience<br>
   Reference: Prof. Dr. Qibin Zhao 
 </p></li>
 </ul>
