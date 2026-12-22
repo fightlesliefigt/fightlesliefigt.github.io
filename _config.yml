@@ -29,7 +29,7 @@ author:
   bio              : "PhD Student in AI for Science"
   location         : "Berlin / Germany"
   employer         : "TU Berlin / BIFOLD Berlin"
-  #uri              : # URL
+  uri              : "https://web.ml.tu-berlin.de/author/shanglin-li/"
   email            : "shanglin.li@tu-berlin.de" 
 
   # Academic websites
