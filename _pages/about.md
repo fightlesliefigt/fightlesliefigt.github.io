@@ -8,11 +8,9 @@ redirect_from:
 ---
 
 <u>Shanglin Li</u> is a doctoral researcher with [Klaus-Robert Müller](https://scholar.google.com/citations?user=jplQac8AAAAJ) at the Technical University of Berlin and a Research Associate with [Mitsuo Kawato](https://scholar.google.com/citations?user=lc7OkdAAAAAJ) at ATR Japan.
-Shanglin is dedicated to developing modern machine learning techniques for neuroimaging, while maintaining interests in generic machine learning topics. 
+Shanglin's research focuses on explainable artificial intelligence (XAI), computational neuroscience, and quantum chemistry, with a broader interest in the foundations of machine learning.
 Shanglin actively collaborates with world-leading labs in machine learning and neural engineering. 
-
 Shanglin's research interests include transfer learning, explainable AI, multimodal learning, and foundation models.
-
 Researchers in related research fields are welcome to collaborate.
 
 
